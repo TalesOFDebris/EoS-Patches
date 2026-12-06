@@ -1,0 +1,2 @@
+.nds
+.relativeinclude on

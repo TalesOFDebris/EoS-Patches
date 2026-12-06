@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.nds
+*.nds.bak
+*.dsv
+*.sav
+tmp/
